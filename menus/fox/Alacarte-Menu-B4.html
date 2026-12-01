@@ -27,7 +27,7 @@ const MENU = {
     wordmark: "THE FOX",
     location: "AT WALTON",
     tagline: "Seasonal Menu",
-    subtitle: "Autumn 2026", // change with each menu refresh
+    subtitle: "December 2026", // change with each menu refresh
   },
 
   // ---------- WHILE YOU DECIDE (appetisers) ----------
@@ -39,29 +39,29 @@ const MENU = {
 
   // ---------- STARTERS ----------
   starters: [
-    { name: "Seared King Scallops", price: "15", desc: "Mango & Chilli salsa, pickled carrots and mooli" },
-    { name: "Soup of the Day", price: "8", desc: "Fresh home-made bread & whipped butter" },
-    { name: "Smoked Mackerel Pate", price: "9", desc: "Toassted homemade bread, pickled cucumber, lemon and chives" },
-    { name: "Chicken Liver Pate", price: "9", desc: "Toasted home-made bread, red onion jam, whipped butter" },
-    { name: "Twice-Baked Lincolnshire Poacher Soufflé", price: "10", desc: "Chive & wholegrain mustard cream, dressed leaves" },
-    { name: "Ham Hock Terrnine", price: "10", desc: "Piccalilli, toast & whipped butter" },
+    { name: "Pan Seared King Scallops", price: "15", desc: "Celeriac purée, apple, pancetta crumb & brown butter" },
+    { name: "Pan-Seared Pheasant", price: "13", desc: "Chicory, blackberry, toasted hazelnut & game jus" },
+    { name: "Cured Sea Trout", price: "13", desc: "Beetroot, dill, horseradish & rye bread" },
+    { name: "Twice Baked Harrogate Blue Soufflé", price: "11", desc: "Spiced pear & toasted walnuts" },
+    { name: "Roast Celeriac & Truffle Velouté", price: "9", desc: "Chestnut crumb & crispy sage" },
+    { name: "Ham Hock & Parsley Terrine", price: "10", desc: "Piccalilli & toasted granary" },
   ],
 
   // ---------- MAINS ----------
   mains: [
-    { name: "Pan Fried Salmon", price: "25", desc: "Creamy seafood risotto, samphire, lemon and tarragon butter" },
-    { name: "Seared Duck Breast", price: "27", desc: "Beetroot remoulade, pommes anna, tenderstem broccoli, blackberry jus" },
-    { name: "Butternut Squash Risotto", price: "19", desc: "Harrogate Blue cheese, chrispy sage and seeds" },
-    { name: "Corn Fed Chicken Supreme", price: "21", desc: "Smoked pancetta & leek macaroni cheese, tenderstem broccoli, parmesan crisp " },
+    { name: "Turkey Paupiette", price: "23", desc: "Roast potatoes, pigs in blankets, honey roast roots, sprouts & pancetta, proper gravy" },
+    { name: "Roast Loin of Venison", price: "28", desc: "Celeriac dauphinoise, salsify, kale, blackberry & juniper jus" },
+    { name: "Slow-Braised Blade of Beef", price: "26", desc: "Horseradish mash, roasted root vegetables, ale & onion jus" },
+    { name: "Pan-Roasted Cod", price: "26", desc: "Brown shrimp butter, charred leek, mussel & saffron broth" },
     { name: "Fish & Chips", price: "<em>regular</em> 21 / <em>small</em> 15", desc: "Fresh haddock in our crisp beer batter with triple cooked chips, lemon & mushy peas" },
-    { name: "Bangers & Mash", price: "18", desc: "Red onion marmalade & proper gravy, tenderstem broccoli" },
     { name: "Pie of the Day", price: "19", desc: "Served with buttery mash, honey & thyme roast carrots and proper gravy" },
-    { name: "Braised Beef Cheek", price: "26", desc: "Creamed potato, honey roast carrots, Guinness bourguignon " },
+    { name: "Bangers & Mash", price: "18", desc: "Red onion marmalade & proper gravy, tenderstem broccoli" },
+    { name: "Truffled Turnip & Wild Mushroom Wellington (v)", price: "19", desc: "Creamed potatoes, winter greens & vegetarian gravy" },
   ],
 
   // ---------- SIDES ----------
   sides: [
-    "Baby Gem, Caesar Dressing & Crispy Onions",
+    "Sprouts, Chestnuts & Pancetta",
     "Tenderstem Broccoli & Sriracha Hot Honey",
     "Honey Roast Carrots",
     "Cauliflower Cheese",
@@ -406,9 +406,7 @@ html, body {
   margin-top: 2mm;
   padding-top: 2mm;
   border-top: 1px solid var(--rule);
-  display: flex;
-  align-items: center;
-  gap: 5mm;
+  text-align: center;
 }
 
 .footer-allergy {
@@ -446,39 +444,56 @@ html, body {
   color: var(--rust);
 }
 
-.footer-main { flex: 1 1 auto; text-align: center; }
+.footer-wifi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4mm;
+  margin-top: 2.5mm;
+}
 
-.footer-qr { flex: 0 0 auto; text-align: center; }
-.footer-qr-card {
-  width: 16mm;
-  height: 16mm;
-  padding: 1.2mm;
+.footer-wifi-qr {
+  flex: 0 0 auto;
+  width: 20mm;
+  height: 20mm;
+  padding: 1.6mm;
   background: #fff;
   border: 0.3mm solid var(--rule);
-  border-radius: 1mm;
+  border-radius: 1.5mm;
 }
-.footer-qr-card svg { display: block; width: 100%; height: 100%; }
-.footer-qr-cap {
+
+.footer-wifi-qr svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.footer-wifi-text {
+  text-align: left;
+}
+
+.footer-wifi-label {
   font-family: "Liberation Serif", "Times New Roman", Times, serif;
-  font-size: 6.5pt;
-  letter-spacing: 0.06em;
+  font-size: 10pt;
   font-weight: 700;
+  letter-spacing: 0.04em;
   color: var(--rust);
-  margin-top: 0.8mm;
-  line-height: 1.15;
+  margin-bottom: 0.8mm;
 }
-.footer-qr-spacer { flex: 0 0 18mm; }
 
 .footer-wifi-creds {
   font-family: "Liberation Serif", "Times New Roman", Times, serif;
-  font-size: 8pt;
-  letter-spacing: 0.12em;
-  color: var(--rust);
+  font-size: 8.5pt;
+  letter-spacing: 0.1em;
+  color: var(--forest);
   font-weight: 600;
-  margin-top: 1mm;
 }
-.footer-wifi-creds .sep { margin: 0 6px; color: var(--grey-light); font-weight: 400; }
 
+.footer-wifi-creds .sep {
+  margin: 0 6px;
+  color: var(--grey-light);
+  font-weight: 400;
+}
 
 /* ========== Print ========== */
 @media print {
@@ -540,19 +555,18 @@ html, body {
 
   <!-- FOOTER -->
   <footer class="page-footer">
-    <div class="footer-qr">
+    <div class="footer-allergy" id="f-allergy"></div>
+    <div class="footer-contact" id="f-contact"></div>
+    <div class="footer-wifi">
       <!-- QR encodes: WIFI:T:WPA;S:The Fox WIFI;P:Food&Drink;;  (scan to auto-join)
            Regenerate if the WiFi credentials change:
            python3 scripts/wifi-qr.py "The Fox WIFI" "Food&Drink" -->
-      <div class="footer-qr-card"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 370" class="segno"><path transform="scale(10)" class="qrline" stroke="#1a1a1a" d="M2 2.5h7m2 0h1m1 0h1m1 0h4m2 0h1m1 0h2m3 0h7m-33 1h1m5 0h1m3 0h3m1 0h3m1 0h5m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m2 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h5m1 0h1m8 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m3 0h2m3 0h1m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h3m1 0h4m2 0h1m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m1 0h7m-23 1h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h4m1 0h1m1 0h2m1 0h1m-30 1h1m5 0h3m1 0h2m2 0h1m1 0h2m1 0h2m1 0h2m1 0h2m-28 1h1m2 0h2m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m3 0h6m-28 1h4m1 0h1m1 0h1m3 0h2m3 0h1m4 0h1m3 0h3m3 0h1m-30 1h1m3 0h1m1 0h4m1 0h1m2 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h2m-32 1h2m2 0h1m5 0h1m3 0h2m1 0h7m1 0h1m1 0h1m3 0h2m-33 1h1m3 0h3m1 0h1m2 0h2m1 0h1m5 0h4m1 0h1m4 0h2m-32 1h1m2 0h1m1 0h1m2 0h2m2 0h2m2 0h3m2 0h2m2 0h2m4 0h2m-33 1h1m5 0h2m3 0h1m1 0h4m1 0h2m1 0h2m3 0h5m1 0h1m-31 1h1m1 0h2m2 0h1m2 0h1m6 0h1m2 0h1m4 0h1m2 0h4m-31 1h1m1 0h3m2 0h3m2 0h4m2 0h1m1 0h4m1 0h5m-31 1h1m2 0h1m3 0h1m2 0h1m4 0h2m1 0h3m6 0h1m3 0h1m-33 1h2m1 0h1m1 0h3m3 0h1m1 0h2m2 0h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-33 1h1m1 0h1m1 0h1m4 0h1m4 0h2m3 0h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h1m-30 1h1m1 0h4m1 0h1m1 0h2m2 0h4m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-30 1h1m4 0h2m1 0h4m1 0h7m1 0h2m3 0h2m-30 1h4m2 0h3m2 0h2m3 0h3m1 0h2m2 0h6m1 0h1m-24 1h4m1 0h2m1 0h3m2 0h1m1 0h2m3 0h1m2 0h2m-33 1h7m2 0h3m6 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h1m5 0h1m2 0h6m2 0h1m1 0h3m1 0h2m3 0h2m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h2m3 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m2 0h1m4 0h1m2 0h1m1 0h2m2 0h2m1 0h2m3 0h1m-32 1h1m1 0h3m1 0h1m3 0h2m1 0h3m1 0h1m3 0h3m4 0h3m-31 1h1m5 0h1m1 0h2m1 0h1m1 0h1m2 0h1m4 0h3m1 0h1m1 0h1m-28 1h7m3 0h8m1 0h2m1 0h4m2 0h1m1 0h1m1 0h1"/></svg></div>
-      <div class="footer-qr-cap">Scan to join<br>our WiFi</div>
+      <div class="footer-wifi-qr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 370" class="segno"><path transform="scale(10)" class="qrline" stroke="#1a1a1a" d="M2 2.5h7m2 0h1m1 0h1m1 0h4m2 0h1m1 0h2m3 0h7m-33 1h1m5 0h1m3 0h3m1 0h3m1 0h5m1 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m2 0h3m2 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m4 0h5m1 0h1m8 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h3m3 0h2m3 0h1m3 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h3m1 0h4m2 0h1m1 0h1m3 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m1 0h7m-23 1h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m5 0h4m1 0h1m1 0h2m1 0h1m-30 1h1m5 0h3m1 0h2m2 0h1m1 0h2m1 0h2m1 0h2m1 0h2m-28 1h1m2 0h2m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m3 0h6m-28 1h4m1 0h1m1 0h1m3 0h2m3 0h1m4 0h1m3 0h3m3 0h1m-30 1h1m3 0h1m1 0h4m1 0h1m2 0h1m4 0h1m2 0h1m1 0h1m1 0h1m1 0h2m-32 1h2m2 0h1m5 0h1m3 0h2m1 0h7m1 0h1m1 0h1m3 0h2m-33 1h1m3 0h3m1 0h1m2 0h2m1 0h1m5 0h4m1 0h1m4 0h2m-32 1h1m2 0h1m1 0h1m2 0h2m2 0h2m2 0h3m2 0h2m2 0h2m4 0h2m-33 1h1m5 0h2m3 0h1m1 0h4m1 0h2m1 0h2m3 0h5m1 0h1m-31 1h1m1 0h2m2 0h1m2 0h1m6 0h1m2 0h1m4 0h1m2 0h4m-31 1h1m1 0h3m2 0h3m2 0h4m2 0h1m1 0h4m1 0h5m-31 1h1m2 0h1m3 0h1m2 0h1m4 0h2m1 0h3m6 0h1m3 0h1m-33 1h2m1 0h1m1 0h3m3 0h1m1 0h2m2 0h1m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-33 1h1m1 0h1m1 0h1m4 0h1m4 0h2m3 0h1m2 0h2m1 0h1m1 0h1m2 0h1m1 0h1m-30 1h1m1 0h4m1 0h1m1 0h2m2 0h4m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-30 1h1m4 0h2m1 0h4m1 0h7m1 0h2m3 0h2m-30 1h4m2 0h3m2 0h2m3 0h3m1 0h2m2 0h6m1 0h1m-24 1h4m1 0h2m1 0h3m2 0h1m1 0h2m3 0h1m2 0h2m-33 1h7m2 0h3m6 0h1m3 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-32 1h1m5 0h1m2 0h6m2 0h1m1 0h3m1 0h2m3 0h2m1 0h1m-32 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h1m1 0h1m2 0h2m3 0h6m1 0h1m-32 1h1m1 0h3m1 0h1m2 0h1m4 0h1m2 0h1m1 0h2m2 0h2m1 0h2m3 0h1m-32 1h1m1 0h3m1 0h1m3 0h2m1 0h3m1 0h1m3 0h3m4 0h3m-31 1h1m5 0h1m1 0h2m1 0h1m1 0h1m2 0h1m4 0h3m1 0h1m1 0h1m-28 1h7m3 0h8m1 0h2m1 0h4m2 0h1m1 0h1m1 0h1"/></svg></div>
+      <div class="footer-wifi-text">
+        <div class="footer-wifi-label">Scan to join our WiFi</div>
+        <div class="footer-wifi-creds" id="f-wifi-creds"></div>
+      </div>
     </div>
-    <div class="footer-main">
-      <div class="footer-allergy" id="f-allergy"></div>
-      <div class="footer-contact" id="f-contact"></div>
-      <div class="footer-wifi-creds" id="f-wifi-creds"></div>
-    </div>
-    <div class="footer-qr-spacer"></div>
   </footer>
 
 </article>
